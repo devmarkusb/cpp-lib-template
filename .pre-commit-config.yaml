@@ -23,8 +23,6 @@ repos:
     hooks:
     - id: markdownlint
       args: [--fix]
-      language: node
-      language_version: '20.19.0'
 
   - repo: https://github.com/codespell-project/codespell
     rev: v2.4.3
