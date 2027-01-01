@@ -132,4 +132,4 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: devmarkusb/devenv/.github/workflows/dependabot-automerge.yml@b7a23d35c4155b84f65df748a8017148aa48a0c4
+    uses: devmarkusb/devenv/.github/workflows/dependabot-automerge.yml@main
